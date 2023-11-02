@@ -12,6 +12,12 @@ Met dat beeld vastgelegd visualiseerde ik de tijdlijn welke `hindernissen` die z
 
 ![76D419C3-3768-4CAF-A8E4-D7307964B0C7_1_201_a](https://github.com/Stefan-Espant/choices-choices-schets-je-ontwikkeling/assets/89298385/864db5ad-4ab3-4428-a5bd-db6fc744426d)
 
+## Overleg met Tristan
+
+Tussendoor had ik met Tristan mijn tijdlijn besproken. Hij zei daar het volgende over:
+
+![Schermafbeelding 2023-11-02 om 21 59 44](https://github.com/Stefan-Espant/choices-choices-schets-je-ontwikkeling/assets/89298385/40a55f88-63d0-458a-b92b-dc36c618f164)
+
 Tot slot tekende ik een praatplaat waarin ik alle tekst weg liet en een metafoor maakte hoe ik dat doel zal bereiken. De plaat is een bergachtige omgeving waarvan de vlag mijn doel is. Wat ik onderweg tegen kom is de grote vraag. Om de praatplaat zo natuurlijk en organisch mogelijk te tekenen heb ik pastelpotloden gebruikt om de zachte tinten eruit te laten springen. Ook gebruikte ik watjes en wattenstaafjes om meer harmonie in de kleuren te krijgen.
 
 ![Schermafbeelding 2023-11-01 om 21 41 23](https://github.com/Stefan-Espant/choices-choices-schets-je-ontwikkeling/assets/89298385/4dc4ddbc-0f32-43fb-93bb-3e419217b760)
