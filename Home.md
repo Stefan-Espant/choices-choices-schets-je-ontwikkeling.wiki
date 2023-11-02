@@ -12,7 +12,7 @@ Met dat beeld vastgelegd visualiseerde ik de tijdlijn welke `hindernissen` die z
 
 ![76D419C3-3768-4CAF-A8E4-D7307964B0C7_1_201_a](https://github.com/Stefan-Espant/choices-choices-schets-je-ontwikkeling/assets/89298385/864db5ad-4ab3-4428-a5bd-db6fc744426d)
 
-## Overleg met Tristan
+## Overleg met Tristan over cryptisch communiceren
 
 Tussendoor had ik met Tristan mijn tijdlijn besproken. Hij zei daar het volgende over:
 
